@@ -6,4 +6,6 @@
 ```
 Arquivos binários < JSON
 Processo de serialização é mais leve (CPU) do que JSON
+Gasta menos recurso de rede
+Processo é mais veloz
 ```
