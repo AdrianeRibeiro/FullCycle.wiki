@@ -1,0 +1,2 @@
+- Arquitetura de Software: é um meio pelo qual se estrutura um projeto, atendendo aos requisitos de qualidade e manutenibilidade. 
+- Design de Software: boas práticas, organização de engenharia para a criação de um software. 
