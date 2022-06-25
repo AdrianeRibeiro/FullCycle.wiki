@@ -1,2 +1,17 @@
 - Arquitetura de Software: é um meio pelo qual se estrutura um projeto, atendendo aos requisitos de qualidade e manutenibilidade. 
 - Design de Software: boas práticas, organização de engenharia para a criação de um software. 
+- Enterprise Business Rules -> Domínio -> Coração de Software
+
+
+```
+Complexidade do Negócio                 Complexidade Acidental 
+Razão pela qual faz o software          API Rest, Django, PHP, Mysql...: é escolhida para tentar resolver a complexidade do negócio
+
+No início do projeto, deve-se pensar mais na complexidade do negócio, em vez das tecnologias para usar isso. 
+Ao misturar as duas, não foca direito em nenhuma delas
+```
+
+----
+CLEAN ARCHITECTURE: FOCAR NO CORAÇÃO DO NEGÓCIO. DEIXAR AS COMPLEXIDADES EXTERNAS POR ÚLTIMO
+----
+
