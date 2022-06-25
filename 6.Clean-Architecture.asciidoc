@@ -4,8 +4,11 @@
 
 
 ```
-Complexidade do Negócio                 Complexidade Acidental 
-Razão pela qual faz o software          API Rest, Django, PHP, Mysql...: é escolhida para tentar resolver a complexidade do negócio
+Complexidade do Negócio                 
+Razão pela qual faz o software          
+
+Complexidade Acidental 
+API Rest, Django, PHP, Mysql...: é escolhida para tentar resolver a complexidade do negócio
 
 No início do projeto, deve-se pensar mais na complexidade do negócio, em vez das tecnologias para usar isso. 
 Ao misturar as duas, não foca direito em nenhuma delas
