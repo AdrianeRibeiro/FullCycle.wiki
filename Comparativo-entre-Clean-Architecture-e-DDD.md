@@ -1,7 +1,7 @@
 - DDD é algo muito mais abrangente do que Clean Arch.
 - Ao trabalhar com patters do DDD, é possível utilizá-los no Clean Arch.
 
-> Elementos do DDD
+### Elementos do DDD
 
 - Domínio: coração da aplicação
     - Entidade
@@ -12,7 +12,7 @@
 
 <br>
 
-> Elementos do Clean Arch
+### Elementos do Clean Arch
 - Entidades
 - UseCases
 - Gateways
@@ -20,13 +20,18 @@
 
 <br>
 
-> No DDD:
+### No DDD:
 
-- **Entidade = Identidade** - algo único que possui um id. Armazena  estado e trabalha com comportamento.
+- _Entidade = Identidade_
+> Algo único que possui um id. Armazena  estado e trabalha com comportamento.
 
-- **Entidades anêmicas**: não possuem regras de negócio ou comportamento e apenas armazenam estado. Não é recomendado utilizá-las com DDD.
 
-- **Entidades ricas**: possuem comportamentos baseado nas regras de negócio da aplicação.
+- _Entidades anêmicas_
+> Não possuem regras de negócio ou comportamento e apenas armazenam estado. Não é recomendado utilizá-las com DDD.
 
-- **Entidade 1 <-> Entidade 2**. Para eu conseguir trabalhar com uma regra de negócio, preciso utilizar mais de uma entidade.
-    - Domain Service: utiliza 2 ou mais entidades para criar as regras de negócio da aplicação.
+- _Entidades ricas_
+> Possuem comportamentos baseado nas regras de negócio da aplicação.
+
+- _Entidade 1 <-> Entidade 2_
+> Para eu conseguir trabalhar com uma regra de negócio, preciso utilizar mais de uma entidade.
+> Domain Service: utiliza 2 ou mais entidades para criar as regras de negócio da aplicação.
