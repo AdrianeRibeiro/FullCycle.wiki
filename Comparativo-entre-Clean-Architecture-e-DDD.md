@@ -10,17 +10,13 @@
 
 - Camadas de Domínio, Serviços de Domínio, Aplicação
 
-<br>
-
 ### Elementos do Clean Arch
 - Entidades
 - UseCases
 - Gateways
 - External Interfaces
 
-<br>
-
-### No DDD:
+### Entidade No DDD
 
 - _Entidade = Identidade_
 > Algo único que possui um id. Armazena  estado e trabalha com comportamento.
@@ -35,3 +31,25 @@
 - _Entidade 1 <-> Entidade 2_
 > Para eu conseguir trabalhar com uma regra de negócio, preciso utilizar mais de uma entidade.
 > Domain Service: utiliza 2 ou mais entidades para criar as regras de negócio da aplicação.
+
+
+### Application Service no DDD: 
+- Camada de Aplicação. Orquestra um fluxo.
+```
+Exemplo:
+Intancia uma entidade com dados que estão chegando, chama um repositório e salva os dados. 
+Envia um email e dispara um evento. 
+Não estou focado na regra e sim no fluxo da aplicação.
+```
+
+### Entidade No Clean Arch
+
+- Consolida regras de negócio
+> Uncle Bob não diz o que utilizar para implementar
+
+```
+Entidade no DDD -> Enterprise Business Rule
+Domain Service no DDD -> Enterprise Business Rule
+Entidade na Clean Arch = Entidades no DDD + Domain Service
+```
+
