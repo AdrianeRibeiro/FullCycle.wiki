@@ -1,5 +1,5 @@
-- DDD é algo muito mais abrangente do que Clean Arch.
-- Ao trabalhar com patters do DDD, é possível utilizá-los no Clean Arch.
+- DDD é algo muito mais abrangente (conceitos, modelagem, linguagem e código) do que Clean Arch. 
+- É possível aplicar o DDD no Clean Arch.
 
 ### Elementos do DDD
 
@@ -8,7 +8,9 @@
     - Agregados
     - Value Objects
 
-- Camadas de Domínio, Serviços de Domínio, Aplicação
+- Serviços de Domínio
+ 
+- Camada de aplicação - Application Service
 
 ### Elementos do Clean Arch
 - Entidades
@@ -53,3 +55,20 @@ Domain Service no DDD -> Enterprise Business Rule
 Entidade na Clean Arch = Entidades no DDD + Domain Service
 ```
 
+### Application Service no DDD é o UseCase no clean arch: 
+- Orquestra 1 fluxo. Resolve uma intenção completa exigida pelo usuário.
+- Um UseCase nunca chama o outro. Usecase acessa entidade, repositórioss ...
+
+Aplicattion Service é equivalente ao UseCase
+UseCase não é reutilizavel por outro fluxo. No service é possível reutilizar e chamar service dentro de outro service.
+
+
+
+
+
+
+
+
+
+
+Camada de infra no DDD é mundo externo
