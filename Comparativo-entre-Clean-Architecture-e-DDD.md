@@ -31,7 +31,7 @@ Application Service        |                          |
 > Domain Service: utiliza 2 ou mais entidades para criar as regras de negócio da aplicação.
 
 
-### Application Service no DDD: 
+### Application Service no DDD
 - Camada de Aplicação. Orquestra um fluxo.
 ```
 Exemplo:
@@ -40,7 +40,7 @@ Envia um email e dispara um evento.
 Não estou focado na regra e sim no fluxo da aplicação.
 ```
 
-### Entidade No Clean Arch
+### Entidades No Clean Arch
 
 - Consolida regras de negócio
 > Uncle Bob não diz o que utilizar para implementar
