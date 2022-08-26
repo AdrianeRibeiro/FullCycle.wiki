@@ -14,24 +14,7 @@ Application Service        |                          |
 -------------------------------------------------------
 ```
 
-### Elementos do DDD
-
-- Domínio: coração da aplicação
-    - Entidade
-    - Agregados
-    - Value Objects
-
-- Serviços de Domínio
- 
-- Camada de aplicação - Application Service
-
-### Elementos do Clean Arch
-- Entidades
-- UseCases
-- Gateways
-- External Interfaces
-
-### Entidade No DDD
+### Entidades no DDD
 
 - _Entidade = Identidade_
 > Algo único que possui um id. Armazena  estado e trabalha com comportamento.
@@ -74,14 +57,3 @@ Entidade na Clean Arch = Entidades no DDD + Domain Service
 
 Aplicattion Service é equivalente ao UseCase
 UseCase não é reutilizavel por outro fluxo. No service é possível reutilizar e chamar service dentro de outro service.
-
-
-
-
-
-
-
-
-
-
-Camada de infra no DDD é mundo externo
