@@ -14,33 +14,26 @@ Application Service        |                          |
 -------------------------------------------------------
 ```
 
+***
+
 ### Entidades no DDD
 
-- _Entidade = Identidade_
+_Entidade = Identidade_
 > Algo único que possui um id. Armazena  estado e trabalha com comportamento.
 
 
-- _Entidades anêmicas_
+_Entidades anêmicas_
 > Não possuem regras de negócio ou comportamento e apenas armazenam estado. Não é recomendado utilizá-las com DDD.
 
-- _Entidades ricas_
+_Entidades ricas_
 > Possuem comportamentos baseado nas regras de negócio da aplicação.
 
-- _Entidade 1 <-> Entidade 2_
+_Entidade 1 <-> Entidade 2_
 > Para eu conseguir trabalhar com uma regra de negócio, preciso utilizar mais de uma entidade.
 > Domain Service: utiliza 2 ou mais entidades para criar as regras de negócio da aplicação.
 
 
-### Application Service no DDD
-- Camada de Aplicação. Orquestra um fluxo.
-```
-Exemplo:
-Intancia uma entidade com dados que estão chegando, chama um repositório e salva os dados. 
-Envia um email e dispara um evento. 
-Não estou focado na regra e sim no fluxo da aplicação.
-```
-
-### Entidades No Clean Arch
+### Entidades no Clean Arch
 
 - Consolida regras de negócio
 > Uncle Bob não diz o que utilizar para implementar
@@ -51,9 +44,27 @@ Domain Service no DDD -> Enterprise Business Rule
 Entidade na Clean Arch = Entidades no DDD + Domain Service
 ```
 
-### Application Service no DDD é o UseCase no clean arch: 
-- Orquestra 1 fluxo. Resolve uma intenção completa exigida pelo usuário.
+***
+
+
+### Application Service no DDD
+- Camada de Aplicação. Orquestra um fluxo.
+
+```
+Exemplo:
+Intancia uma entidade com dados que estão chegando, chama um repositório e salva os dados. 
+Envia um email e dispara um evento. 
+Não estou focado na regra e sim no fluxo da aplicação.
+```
+
+
+### UseCase no Clean Arch: 
+- Orquestra 1 fluxo. Resolve uma intenção completa requerida.
 - Um UseCase nunca chama o outro. Usecase acessa entidade, repositórioss ...
 
-Aplicattion Service é equivalente ao UseCase
-UseCase não é reutilizavel por outro fluxo. No service é possível reutilizar e chamar service dentro de outro service.
+```
+Aplication Service é equivalente ao UseCase
+UseCase não é reutilizavel por outro fluxo. 
+No service é possível reutilizar e chamar service dentro de outro service.
+```
+
