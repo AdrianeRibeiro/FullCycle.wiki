@@ -1,6 +1,19 @@
 - DDD é algo muito mais abrangente (conceitos, modelagem, linguagem e código) do que Clean Arch. 
 - É possível aplicar o DDD no Clean Arch.
 
+### Elementos
+```
+DDD                              Clean Arch
+-------------------------------------------------------
+Domínio                    | Entidade                 |
+Entidade                   | UseCases                 |
+Agregados                  | Gateways                 |
+Value Objects              | External Interfaces      |
+Serviços de Domínio        |                          |
+Application Service        |                          |
+-------------------------------------------------------
+```
+
 ### Elementos do DDD
 
 - Domínio: coração da aplicação
